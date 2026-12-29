@@ -3,7 +3,7 @@
 <div align="left">My name is Pawel, and I'm a Java developer with a passion for learning new technologies. I'm excited to share my projects and experiences with you. In addition to my expertise in Java, I'm particularly interested in learning and working with different AI tools, Google Cloud Platform (GCP) and Kubernetes.</div>  
   
 
-- 🔭 I’m currently working on [VetSCribe](https://github.com/PawelKwidzinski/VetScribe)
+- 🔭 I’m currently working on [VetScribe](https://github.com/PawelKwidzinski/VetScribe)
 - 🌱 I’m currently learning AI Automation and Kubernetes  
 - 💬 Ask me about Java, Spring Boot
 - ⚡ Fun fact: I use tabs over spaces  
